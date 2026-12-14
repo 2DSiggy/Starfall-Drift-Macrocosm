@@ -242,7 +242,7 @@
     effects:
     - !type:AddReagentToBloodstream
       reagent: NorepinephricAcid
-      amount: 23
+      quantity: 23
 
 - type: entity
   parent: BaseActionChangelingSting
