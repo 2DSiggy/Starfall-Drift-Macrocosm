@@ -107,6 +107,8 @@
   - type: ZombieImmune
   - type: Vocal
     emoteSounds: Skeleton
+    wilhelm: #Starfall
+      path: /Audio/_Starfall/Voice/Skeleton/bad_to_the_bone.ogg #Starfall
   - type: SkeletonAccent
   - type: Fixtures
     fixtures:
